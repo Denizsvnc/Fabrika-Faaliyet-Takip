@@ -1,0 +1,38 @@
+.header {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid var(--border);
+    background: linear-gradient(135deg, var(--background) 0%, var(--background-secondary) 100%);
+}
+
+.header__brand {
+    display: flex;
+    align-items: center;
+    gap: 0.875rem;
+}
+
+.header__badge {
+    width: 4.75rem;
+    height: 4.75rem;
+    border-radius: 0.875rem;
+    display: grid;
+    place-items: center;
+    font-weight: 700;
+    color: var(--white);
+    background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+    box-shadow: 0 10px 24px rgba(11, 99, 206, 0.2);
+}
+
+.header__title {
+    margin: 0;
+    font-size: 1.125rem;
+    line-height: 1.2;
+    color: var(--text-primary);
+}
+
+.header__subtitle {
+    margin: 0.15rem 0 0;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+

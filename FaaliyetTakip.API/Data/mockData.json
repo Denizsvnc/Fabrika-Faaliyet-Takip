@@ -1,0 +1,161 @@
+{
+  "Uretimler": [
+    {
+      "KayitNo": 1,
+      "Baslangic": "2026-07-23T07:30:00",
+      "Bitis": "2026-07-23T08:30:00",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 2,
+      "Baslangic": "2026-07-23T09:50:00",
+      "Bitis": "2026-07-23T10:30:00",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 3,
+      "Baslangic": "2026-07-14T20:36:38",
+      "Bitis": "2026-07-14T20:36:43",
+      "Statu": "URETIM",
+      "DurusNedeni": "Arıza"
+    },
+    {
+      "KayitNo": 4,
+      "Baslangic": "2026-07-14T20:36:49",
+      "Bitis": "2026-07-14T20:36:52",
+      "Statu": "URETIM",
+      "DurusNedeni": "deneme"
+    },
+    {
+      "KayitNo": 5,
+      "Baslangic": "2026-07-14T20:42:23",
+      "Bitis": "2026-07-14T20:42:29",
+      "Statu": "URETIM",
+      "DurusNedeni": "deneme"
+    },
+    {
+      "KayitNo": 6,
+      "Baslangic": "2026-07-14T20:49:38",
+      "Bitis": "2026-07-14T20:49:39",
+      "Statu": "URETIM",
+      "DurusNedeni": "Makine Arızası"
+    },
+    {
+      "KayitNo": 7,
+      "Baslangic": "2026-07-14T20:54:32",
+      "Bitis": "2026-07-14T20:58:29",
+      "Statu": "URETIM",
+      "DurusNedeni": "Parça Beklemesi"
+    },
+    {
+      "KayitNo": 8,
+      "Baslangic": "2026-07-14T21:05:53",
+      "Bitis": "2026-07-14T21:05:57",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 9,
+      "Baslangic": "2026-07-14T21:05:57",
+      "Bitis": "2026-07-14T21:06:07",
+      "Statu": "DURUS",
+      "DurusNedeni": "dene"
+    },
+    {
+      "KayitNo": 10,
+      "Baslangic": "2026-07-14T21:06:07",
+      "Bitis": "2026-07-14T21:08:28",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 11,
+      "Baslangic": "2026-07-14T21:08:28",
+      "Bitis": "2026-07-14T21:09:43",
+      "Statu": "DURUS",
+      "DurusNedeni": "deneme11"
+    },
+    {
+      "KayitNo": 12,
+      "Baslangic": "2026-07-14T21:09:43",
+      "Bitis": "2026-07-14T21:11:09",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 13,
+      "Baslangic": "2026-07-14T21:11:09",
+      "Bitis": "2026-07-14T21:11:27",
+      "Statu": "DURUS",
+      "DurusNedeni": "malzeme"
+    },
+    {
+      "KayitNo": 14,
+      "Baslangic": "2026-07-14T21:32:31",
+      "Bitis": "2026-07-14T21:32:34",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 15,
+      "Baslangic": "2026-07-15T12:06:26",
+      "Bitis": "2026-07-15T12:06:34",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 16,
+      "Baslangic": "2026-07-15T12:06:34",
+      "Bitis": "2026-07-15T12:07:15",
+      "Statu": "DURUS",
+      "DurusNedeni": "Yemek Molası"
+    },
+    {
+      "KayitNo": 17,
+      "Baslangic": "2026-07-15T12:07:15",
+      "Bitis": "2026-07-15T12:08:26",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 18,
+      "Baslangic": "2026-07-15T12:08:26",
+      "Bitis": "2026-07-15T12:09:13",
+      "Statu": "DURUS",
+      "DurusNedeni": "Yemek Molası"
+    },
+    {
+      "KayitNo": 19,
+      "Baslangic": "2026-07-15T12:15:14",
+      "Bitis": "2026-07-15T12:15:15",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 20,
+      "Baslangic": "2026-07-15T12:20:04",
+      "Bitis": "2026-07-15T12:20:06",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    }
+  ],
+  "Duruslar": [
+    {
+      "Baslangic": "10:00:00",
+      "Bitis": "10:15:00",
+      "DurusNedeni": "Çay Molası"
+    },
+    {
+      "Baslangic": "12:00:00",
+      "Bitis": "12:30:00",
+      "DurusNedeni": "Yemek Molası"
+    },
+    {
+      "Baslangic": "15:00:00",
+      "Bitis": "15:15:00",
+      "DurusNedeni": "Çay Molası"
+    }
+  ]
+}

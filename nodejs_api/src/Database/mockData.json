@@ -1,0 +1,71 @@
+{
+  "Uretimler": [
+    {
+      "KayitNo": 1,
+      "Baslangic": "2026-07-23T07:30:00",
+      "Bitis": "2026-07-23T08:30:00",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 2,
+      "Baslangic": "2026-07-23T09:50:00",
+      "Bitis": "2026-07-23T10:30:00",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 3,
+      "Baslangic": "2026-07-14T20:36:38",
+      "Bitis": "2026-07-14T20:36:43",
+      "Statu": "URETIM",
+      "DurusNedeni": "Arıza"
+    },
+    {
+      "KayitNo": 4,
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 5,
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 6,
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 7,
+      "Baslangic": "2026-07-23T14:50:00",
+      "Bitis": "2026-07-23T15:20:00",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    },
+    {
+      "KayitNo": 8,
+      "Baslangic": "2026-07-16T02:12:53",
+      "Bitis": "2026-07-16T02:12:55",
+      "Statu": "URETIM",
+      "DurusNedeni": null
+    }
+  ],
+  "Duruslar": [
+    {
+      "Baslangic": "10:00:00",
+      "Bitis": "10:15:00",
+      "DurusNedeni": "Çay Molası"
+    },
+    {
+      "Baslangic": "12:00:00",
+      "Bitis": "12:30:00",
+      "DurusNedeni": "Yemek Molası"
+    },
+    {
+      "Baslangic": "15:00:00",
+      "Bitis": "15:15:00",
+      "DurusNedeni": "Çay Molası"
+    }
+  ]
+}

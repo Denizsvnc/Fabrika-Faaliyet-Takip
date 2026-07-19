@@ -1,0 +1,7 @@
+.startButton{
+    background-color: var(--success);
+}
+
+.stopButton{
+    background-color: var(--danger);
+}

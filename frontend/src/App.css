@@ -1,0 +1,38 @@
+:root {
+  /* Primary */
+  --primary: #0B63CE;
+  --primary-hover: #0957B5;
+  --primary-light: #EAF4FF;
+
+  /* Secondary */
+  --secondary: #00B8D9;
+  --secondary-hover: #009FBC;
+  --secondary-light: #E8FCFF;
+
+  /* Accent */
+  --accent: #6C63FF;
+  --accent-light: #F1F0FF;
+
+  /* Success */
+  --success: #22C55E;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+
+  /* Background */
+  --background: #FFFFFF;
+  --background-secondary: #F7F9FC;
+  --surface: #FFFFFF;
+
+  /* Text */
+  --text-primary: #1B2430;
+  --text-secondary: #5E6C84;
+  --text-muted: #98A2B3;
+
+  /* Borders */
+  --border: #E5E7EB;
+  --border-light: #F1F5F9;
+
+  /* Misc */
+  --white: #FFFFFF;
+  --black: #000000;
+}
